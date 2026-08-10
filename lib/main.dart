@@ -1,4 +1,5 @@
 import 'package:e7_all/image.dart';
+import 'package:e7_all/image2.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -11,7 +12,7 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Scaffold(body: Center(child: ImageWidget())),
+      home: Scaffold(body: Center(child: WidImage())),
     );
   }
 

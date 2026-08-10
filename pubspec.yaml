@@ -19,3 +19,6 @@ flutter:
   uses-material-design: true
   assets:
        - assets/pez.jpg
+       - assets/disco.jpg
+       - assets/gato.jpg
+       - assets/textura.jpg
