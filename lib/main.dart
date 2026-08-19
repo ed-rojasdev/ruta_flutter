@@ -1,6 +1,11 @@
+import 'package:e7_all/button.dart';
+import 'package:e7_all/carrusel.dart';
+import 'package:e7_all/cuadricula.dart';
+import 'package:e7_all/grid.dart';
 import 'package:e7_all/icons.dart';
 import 'package:e7_all/image.dart';
 import 'package:e7_all/image2.dart';
+import 'package:e7_all/view_grid.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -13,7 +18,7 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      home: Scaffold(body: Center(child: WdIcon())),
+      home: Scaffold(body: Center(child: Cuadricula())),
     );
   }
 
